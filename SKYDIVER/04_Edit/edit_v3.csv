@@ -1,0 +1,20 @@
+segment,source,start_seconds,end_seconds,speed,timeline_start_approx,timeline_end_approx,notes
+0,01_Nightmare.mp4,0.420,11.850,1,0.000,11.430,
+1,02_Awakening.mp4,0.750,11.900,1,11.430,22.580,
+2,03_Opening_Ceremony.mp4,0.480,26.250,1,22.580,48.350,
+3,03_Opening_Ceremony.mp4,29.250,37.950,1,48.350,57.050,
+4,04A_Launch.mp4,0.220,5.780,1,57.050,62.610,
+5,04B_Aerial_Chase.mp4,0.460,5.050,1,62.610,67.200,
+6,04C_Shot_Intercept.mp4,0.460,6.440,1,67.200,73.180,
+7,05A_Aerial_Combat.mp4,0.420,8.820,1,73.180,81.580,
+8,05B_Teammate_Rescue.mp4,0.450,9.950,1,81.580,91.080,
+9,05C_Storm.mp4,3.060,5.280,1,91.080,93.300,
+10,05C_Storm.mp4,5.980,7.600,1,93.300,94.920,
+11,06A_Goddess_Haven.mp4,0.440,10.420,1,94.920,104.900,
+12,02_Awakening.mp4,1.550,2.450,1,104.900,105.800,
+13,02_Awakening.mp4,0.680,2.450,-4,105.800,106.243,reverse
+14,01_Nightmare.mp4,8.150,11.420,-5,106.243,106.897,reverse
+15,01_Nightmare.mp4,8.200,11.450,1,106.897,110.147,
+16,06B_Devil_of_Haven.mp4,0.420,11.950,1,110.147,121.677,
+17,07_New_Rescue_Explosion.mp4,0.960,23.800,1,121.677,144.517,fade to black
+18,08_Workshop.mp4,0.450,17.950,1,144.517,162.017,
